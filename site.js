@@ -14,16 +14,17 @@ document.addEventListener('keydown', event => {
 })
 window.matchMedia('(max-width: 1000px)').addEventListener('change', () => setMenu(false))
 
-const level = document.querySelector('#level')
-const links = document.querySelectorAll('.whatsapp')
-const base = new URL(links[0].href)
-function updateMessage() {
-  const url = new URL(base)
-  if (level.value) url.searchParams.set('text', base.searchParams.get('text') + '\n' + level.dataset.label + ': ' + level.value)
-  for (const link of links) link.href = url.href
+const program = document.querySelector('#program')
+if (program) {
+  const level = document.querySelector('#level')
+  const links = document.querySelectorAll('.tailored, .quick')
+  function updateMessage() {
+    const message = program.value + (level.value ? '\n' + level.dataset.label + ': ' + level.value : '')
+    for (const link of links) link.href = link.href.split('?')[0] + '?text=' + encodeURIComponent(message)
+  }
+  for (const field of [program,level]) field.addEventListener('change',updateMessage)
+  window.addEventListener('pageshow', updateMessage)
 }
-level.addEventListener('change', updateMessage)
-window.addEventListener('pageshow', updateMessage)
 
 const dialog = document.querySelector('dialog')
 const preview = dialog.querySelector('img')
