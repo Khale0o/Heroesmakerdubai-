@@ -205,3 +205,24 @@ html[dir=rtl] .hero h1{font-size:clamp(38px,5vw,66px)}
 .rights{width:min(1160px,91%);margin:26px auto 0;padding:20px 0 0;border-top:1px solid #c7dfe6;color:#405970;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px}
 .rights bdi{font:750 15px system-ui,sans-serif;color:#062b52}
 footer{padding-bottom:24px}
+#reviews .rail{display:flex;align-items:stretch;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain}
+.rail article{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;min-width:0;overflow-wrap:anywhere}
+.rail.active{scrollbar-width:none}
+.rail.active::-webkit-scrollbar{display:none}
+.pager:not([hidden]){display:flex;justify-content:center;align-items:center;gap:13px;margin-top:20px}
+.pager button{border:1px solid #b6cdd9;border-radius:30px;min-width:44px;height:44px;background:#effbfc}
+.pager button:hover{background:#d1f5fb}
+.pager #auto{padding-inline:18px;font-size:.91em}
+#position{font-size:15px;min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+#prev{transform:rotate(180deg)}
+.watch{display:flex;align-items:center;gap:10px;padding:4px 0;margin-top:14px;font-weight:700;color:white}
+.watch span{background:#dbf9ff;color:#06284a;border-radius:50%;font:14px/34px system-ui;width:34px;text-align:center}
+.watch small{color:#b4e8ff;font-weight:500}
+#film{background:#042340;color:white;max-height:94dvh;max-width:94vw;width:min(420px,45dvh,94vw)}
+.filmbar{display:flex;align-items:center;justify-content:space-between;padding:4px 12px}
+#film button{position:static;font-size:28px}
+#film video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:black}
+#film a{padding:8px;text-decoration:underline}
+@media(max-width:940px){.rail article{flex-basis:calc((100% - 18px)/2)}}
+@media(max-width:680px){.rail article{flex-basis:100%}.pager:not([hidden]){gap:8px}.watch{margin-top:9px}.hero .score{margin-top:12px}}
+@media(orientation:landscape) and (max-height:540px){#film{width:88vw}#film video{height:70dvh}}

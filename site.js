@@ -51,3 +51,72 @@ for (const photo of document.querySelectorAll('.photo')) {
 dialog.addEventListener('click', event => {
   if (event.target !== preview) dialog.close()
 })
+
+const film = document.querySelector('#film')
+if (film) {
+  const player = film.querySelector('video')
+  document.querySelector('.watch').onclick = () => {
+    film.showModal()
+    if (!player.hasAttribute('src')) {
+      player.poster = player.dataset.cover
+      player.src = player.dataset.src
+    }
+    player.play().catch(() => { film.querySelector('a').hidden = false })
+  }
+  film.querySelector('button').onclick = () => film.close()
+  film.addEventListener('click', e => { if (e.target === film) film.close() })
+  film.addEventListener('close', () => player.pause())
+  player.addEventListener('error', () => { film.querySelector('a').hidden = false })
+}
+
+const rail = document.querySelector('#quotes')
+if (rail) {
+  const cards = Array.from(rail.children)
+  const pager = document.querySelector('.pager')
+  const auto = pager.querySelector('#auto')
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+  const rtl = document.documentElement.dir === 'rtl'
+  let playing = !reduced.matches
+  let visible = false
+  let timer
+  const stride = () => Math.abs(cards[1].offsetLeft - cards[0].offsetLeft)
+  const first = () => Math.round(Math.abs(rail.scrollLeft) / stride())
+  const count = () => Math.round((rail.clientWidth + 18) / stride())
+  function showPosition() {
+    const a = first() + 1
+    const b = Math.min(cards.length, a + count() - 1)
+    pager.querySelector('#position').textContent = (a === b ? a : a + '–' + b) + ' / ' + cards.length
+  }
+  function move(dir) {
+    const pages = cards.length - count() + 1
+    const target = (first() + dir + pages) % pages
+    rail.scrollTo({left: (rtl ? -1 : 1) * stride() * target, behavior: reduced.matches ? 'instant' : 'smooth'})
+  }
+  function refresh() {
+    clearInterval(timer)
+    auto.textContent = playing ? auto.dataset.stop : auto.dataset.start
+    if (visible && playing && !document.hidden && !rail.matches(':hover') && !document.querySelector('dialog[open]')) timer = setInterval(() => move(1),6500)
+  }
+  function stop() { playing = false; refresh() }
+  pager.hidden = false
+  rail.classList.add('active')
+  auto.onclick = () => { playing = !playing; refresh() }
+  pager.querySelector('#prev').onclick = () => { stop(); move(-1) }
+  pager.querySelector('#next').onclick = () => { stop(); move(1) }
+  rail.addEventListener('scroll',showPosition,{passive:true})
+  rail.addEventListener('keydown',e => {
+    if (['ArrowLeft','ArrowRight'].includes(e.key)) {
+      e.preventDefault()
+      stop()
+      move((e.key === 'ArrowLeft') === rtl ? 1 : -1)
+    }
+  })
+  for (const ev of ['focusin','pointerdown','touchstart']) rail.addEventListener(ev,stop,{passive:true})
+  for (const ev of ['mouseenter','mouseleave']) rail.addEventListener(ev,refresh)
+  document.addEventListener('visibilitychange',refresh)
+  reduced.addEventListener('change',stop)
+  window.addEventListener('resize',showPosition)
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; refresh() },{threshold:0.4}).observe(rail)
+  showPosition()
+  refresh()
+}
