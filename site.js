@@ -120,3 +120,17 @@ if (rail) {
   showPosition()
   refresh()
 }
+
+// Keep readers on the same section when changing languages.
+const languageLink = document.querySelector('.lang')
+const translatedPage = languageLink.pathname
+function syncSection() {
+  const section = location.hash.slice(1)
+  languageLink.href = translatedPage + (section && document.getElementById(section) ? location.hash : '')
+}
+syncSection()
+window.addEventListener('hashchange',syncSection)
+window.addEventListener('pageshow', () => setMenu(false))
+document.querySelector('header').addEventListener('focusout', e => {
+  if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setMenu(false)
+})
