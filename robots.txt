@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://heroesmakerdubai.vercel.app/sitemap.xml

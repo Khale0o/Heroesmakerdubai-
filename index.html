@@ -1,850 +1,129 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <title>
-      Heroes Maker Swimming Academy – 10% Off + Free Trial | Al Warqa, Dubai
-    </title>
-    <meta
-      name="description"
-      content="Heroes Maker Swimming Academy in Al Warqa, Dubai offers professional swimming lessons for kids with certified coaches. Get 10% Off + Free Trial. Book now!"
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="format-detection" content="telephone=no" />
-    <link
-      rel="preload"
-      href="https://i.ibb.co/N25xCbX9/photo1.jpg"
-      as="image"
-    />
-    <link rel="preconnect" href="https://maps.google.com" />
-
-    <!-- Open Graph / Social Media -->
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Heroes Maker Swimming Academy – 10% Off + Free Trial | Al Warqa, Dubai"
-    />
-    <meta
-      property="og:description"
-      content="Professional swimming lessons for kids in Al Warqa, Dubai. Limited-time 10% discount + free trial!"
-    />
-    <meta
-      property="og:image"
-      content="https://i.ibb.co/BVf8XpYT/discount20.png"
-    />
-    <meta property="og:url" content="https://your-domain.example/" />
-    <meta property="og:site_name" content="Heroes Maker Swimming Academy" />
-    <meta property="og:locale" content="en_AE" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Heroes Maker Swimming Academy – 10% Off + Free Trial"
-    />
-    <meta
-      name="twitter:description"
-      content="Professional swimming lessons for kids in Al Warqa, Dubai. Book your free trial today!"
-    />
-    <meta
-      name="twitter:image"
-      content="https://i.ibb.co/BVf8XpYT/discount20.png"
-    />
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://your-domain.example/" />
-
-    <!-- Favicon (add your actual favicon) -->
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <style>
-      :root {
-        --clr-primary: #00796b;
-        --clr-primary-dark: #004d40;
-        --clr-accent: #25d366;
-        --clr-accent-hover: #1ebe57;
-        --clr-bg: #e0f7fa;
-        --clr-offer-bg: #004d40;
-        --clr-offer-text: #a5d6a7;
-        --clr-text: #004d40;
-        --clr-white: #ffffff;
-        --radius: 8px;
-        --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.15);
-        --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.2);
-        --transition-fast: 0.25s ease;
-        --max-width: min(92vw, 1100px);
-        --fs-hero-title: clamp(2rem, 5vw, 3.25rem);
-        --fs-hero-sub: clamp(1.1rem, 3vw, 1.5rem);
-        --fs-section-title: clamp(1.5rem, 4vw, 2.25rem);
-        --fs-body: clamp(1rem, 2.5vw, 1.125rem);
-      }
-
-      /* Base styles */
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        margin: 0;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
-          sans-serif;
-        background: var(--clr-bg);
-        color: var(--clr-text);
-        line-height: 1.5;
-        -webkit-font-smoothing: antialiased;
-      }
-
-      img {
-        max-width: 100%;
-        height: auto;
-        display: block;
-      }
-
-      a {
-        text-decoration: none;
-        color: var(--clr-primary);
-      }
-
-      h1,
-      h2,
-      h3 {
-        line-height: 1.2;
-      }
-
-      /* Header */
-      header.site-header {
-        position: sticky;
-        top: 0;
-        z-index: 100;
-        background: var(--clr-primary);
-        color: var(--clr-white);
-        padding: 0.75rem 1rem;
-        box-shadow: var(--shadow-sm);
-      }
-
-      .site-header__inner {
-        max-width: var(--max-width);
-        margin: 0 auto;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-      }
-
-      .site-logo {
-        font-size: 1.25rem;
-        font-weight: 700;
-        color: var(--clr-white);
-      }
-
-      nav.site-nav {
-        display: flex;
-        gap: 1.25rem;
-        align-items: center;
-      }
-
-      nav.site-nav a {
-        color: var(--clr-white);
-        font-weight: 600;
-        padding: 0.5rem;
-        transition: opacity var(--transition-fast);
-      }
-
-      nav.site-nav a:hover {
-        opacity: 0.9;
-      }
-
-      @media (max-width: 640px) {
-        nav.site-nav {
-          position: fixed;
-          top: 60px;
-          left: 0;
-          right: 0;
-          display: none;
-          flex-direction: column;
-          background: var(--clr-primary-dark);
-          padding: 1rem;
-          gap: 1rem;
-        }
-
-        nav.site-nav.is-open {
-          display: flex;
-        }
-      }
-
-      .site-nav-toggle {
-        background: none;
-        border: none;
-        color: var(--clr-white);
-        font-size: 1.5rem;
-        cursor: pointer;
-        padding: 0.5rem;
-      }
-
-      @media (min-width: 641px) {
-        .site-nav-toggle {
-          display: none;
-        }
-      }
-
-      /* Hero section */
-.hero {
-  text-align: center;
-  padding: 6rem 1rem 7rem;
-  background: 
-    linear-gradient(
-      rgba(0, 121, 107, 0.65),
-rgba(0, 121, 107, 0.65)
-    ),
-    url("../images/WhatsApp Image 2025-07-22 at 3.04.29 AM (1).jpeg") center/cover no-repeat;
-  color: var(--clr-white);
-  min-height: 400px; /* Ensures hero section has minimum height */
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  position: relative;
-}
-
-      .hero h1 {
-        font-size: var(--fs-hero-title);
-        margin: 0 0 0.5em;
-      }
-
-      .hero p {
-        font-size: var(--fs-hero-sub);
-        margin: 0 0 1.25em;
-        max-width: 600px;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      /* Buttons */
-      .cta-btn,
-      .btn-call,
-      .btn-whatsapp {
-        display: inline-block;
-        padding: 1rem 2rem;
-        font-size: 1.25rem;
-        font-weight: 700;
-        border-radius: 50px;
-        color: var(--clr-white);
-        box-shadow: var(--shadow-md);
-        transition: all var(--transition-fast);
-        text-align: center;
-        border: none;
-        cursor: pointer;
-      }
-
-      .cta-btn {
-        background: var(--clr-accent);
-      }
-
-      .cta-btn:hover {
-        background: var(--clr-accent-hover);
-        transform: scale(1.03);
-      }
-
-      /* Offer card */
-      .offer-card {
-        max-width: var(--max-width);
-        margin: 3rem auto;
-        background: var(--clr-offer-bg);
-        color: var(--clr-offer-text);
-        padding: 2rem 1.5rem;
-        border-radius: var(--radius);
-        text-align: center;
-      }
-
-      .offer-card strong {
-        font-size: 1.5rem;
-        display: block;
-        margin-bottom: 0.5rem;
-        color: var(--clr-white);
-      }
-
-      /* Features */
-      .features {
-        max-width: var(--max-width);
-        margin: 4rem auto;
-        padding-inline: 1rem;
-      }
-
-      .section-title {
-        text-align: center;
-        font-size: var(--fs-section-title);
-        margin-bottom: 2rem;
-        color: var(--clr-primary-dark);
-      }
-
-      .feature-grid {
-        display: grid;
-        gap: 1.5rem;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      }
-
-      .feature-item {
-        background: var(--clr-white);
-        border-radius: var(--radius);
-        padding: 1.75rem 1.25rem;
-        text-align: center;
-        box-shadow: var(--shadow-sm);
-        transition: transform var(--transition-fast);
-      }
-
-      .feature-item:hover {
-        transform: translateY(-5px);
-      }
-
-      .feature-item h3 {
-        color: var(--clr-primary-dark);
-        margin-bottom: 0.75rem;
-      }
-
-      /* Gallery */
-      .gallery {
-        max-width: var(--max-width);
-        margin: 4rem auto;
-        padding-inline: 1rem;
-      }
-
-      .gallery-grid {
-        display: grid;
-        gap: 0.75rem;
-        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      }
-
-      .gallery-grid img {
-        border-radius: var(--radius);
-        cursor: pointer;
-        transition: transform 0.2s;
-        aspect-ratio: 4/3;
-        object-fit: cover;
-      }
-
-      .gallery-grid img:hover {
-        transform: scale(1.03);
-      }
-
-      /* Lightbox */
-      .lightbox {
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.9);
-        display: none;
-        place-items: center;
-        padding: 1rem;
-        z-index: 1000;
-      }
-
-      .lightbox.is-open {
-        display: grid;
-      }
-
-      .lightbox img {
-        max-height: 90vh;
-        max-width: 90vw;
-        border-radius: var(--radius);
-      }
-
-      .lightbox button {
-        position: absolute;
-        top: 1rem;
-        right: 1rem;
-        background: none;
-        border: none;
-        font-size: 2rem;
-        color: var(--clr-white);
-        cursor: pointer;
-      }
-
-      /* Location */
-      .location {
-        max-width: var(--max-width);
-        margin: 4rem auto;
-        padding-inline: 1rem;
-        text-align: center;
-      }
-
-      .map-embed {
-        position: relative;
-        padding-bottom: 56.25%;
-        height: 0;
-        overflow: hidden;
-        border-radius: var(--radius);
-        margin-top: 1.5rem;
-      }
-
-      .map-embed iframe {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        border: 0;
-      }
-
-      .map-cta {
-        margin-top: 1rem;
-      }
-
-      .map-cta a {
-        color: var(--clr-primary);
-        font-weight: 600;
-      }
-
-      .rating {
-        margin-top: 0.5rem;
-        font-size: 1.25rem;
-      }
-
-      /* Contact */
-      .contact {
-        max-width: var(--max-width);
-        margin: 4rem auto 6rem;
-        padding-inline: 1rem;
-        text-align: center;
-      }
-
-      .contact p {
-        margin-bottom: 2rem;
-        max-width: 600px;
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .contact-actions {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 1rem;
-      }
-
-      .btn-call {
-        background: var(--clr-primary);
-      }
-
-      .btn-call:hover {
-        background: var(--clr-primary-dark);
-        transform: scale(1.03);
-      }
-
-      .btn-whatsapp {
-        background: var(--clr-accent);
-      }
-
-      .btn-whatsapp:hover {
-        background: var(--clr-accent-hover);
-        transform: scale(1.03);
-      }
-
-      /* Mobile action bar */
-      .mobile-action-bar {
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 999;
-        display: flex;
-        justify-content: space-around;
-        padding: 0.75rem;
-        background: var(--clr-white);
-        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
-      }
-
-      .mobile-action-bar a {
-        flex: 1;
-        margin: 0 0.25rem;
-        text-align: center;
-        padding: 0.75rem 0;
-        border-radius: 40px;
-        color: var(--clr-white);
-        font-weight: 600;
-      }
-
-      .mobile-action-bar a.call {
-        background: var(--clr-primary);
-      }
-
-      .mobile-action-bar a.wa {
-        background: var(--clr-accent);
-      }
-
-      @media (min-width: 640px) {
-        .mobile-action-bar {
-          display: none;
-        }
-      }
-
-      /* Footer */
-      footer.site-footer {
-        text-align: center;
-        padding: 3rem 1rem;
-        font-size: 0.95rem;
-        color: rgba(0, 77, 64, 0.7);
-        background: var(--clr-white);
-      }
-
-      /* Accessibility improvements */
-      .visually-hidden {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-      }
-
-      /* Focus styles for accessibility */
-      a:focus-visible,
-      button:focus-visible {
-        outline: 2px solid var(--clr-primary-dark);
-        outline-offset: 2px;
-      }
-
-      /* Loading optimization */
-      .lazy {
-        opacity: 0;
-        transition: opacity 0.3s;
-      }
-
-      .lazy.loaded {
-        opacity: 1;
-      }
-    </style>
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="site-header__inner">
-        <h1 class="site-logo">Heroes Maker</h1>
-        <button
-          class="site-nav-toggle"
-          aria-expanded="false"
-          aria-controls="site-menu"
-          aria-label="Toggle navigation"
-        >
-          ☰
-        </button>
-        <nav class="site-nav" id="site-menu" aria-label="Main navigation">
-          <a href="#offer">Special Offer</a>
-          <a href="#features">Why Choose Us</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#location">Location</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero__content">
-          <h1>Professional Swimming Lessons for Kids</h1>
-          <p>
-            Certified coaches • Safe environment • Fast progress • Fun learning
-            experience
-          </p>
-          <a href="#contact" class="cta-btn">Get 10% Off + Free Trial</a>
-        </div>
-      </section>
-
-<section id="offer" class="offer-card" aria-labelledby="offer-heading">
-  <h2 id="offer-heading" class="visually-hidden">Special Offer</h2>
-  <div class="offer-content" style="text-align: center; max-width: 600px; margin: 0 auto; padding: 20px;">
-    <strong style="display: block; font-size: 1.5em; margin-bottom: 10px;">Limited Time Offer: 10% OFF + Free Trial!</strong>
-    <p style="margin-bottom: 20px;">Secure your slot now for the upcoming session in Al Warqa, Dubai.</p>
-    
-    
-  </div>
+<!doctype html>
+<html lang="en-AE" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kids’ Swimming Lessons in Al Warqa, Dubai | Heroes Maker</title>
+<meta name="description" content="Book a free trial at Heroes Maker Swimming Academy, Newlands School, Al Warqa 1, Dubai. See the pool, read Google reviews and ask about small group lessons.">
+<meta name="theme-color" content="#062b52">
+<link rel="canonical" href="https://heroesmakerdubai.vercel.app/">
+<link rel="alternate" hreflang="en-AE" href="https://heroesmakerdubai.vercel.app/">
+<link rel="alternate" hreflang="ar-AE" href="https://heroesmakerdubai.vercel.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://heroesmakerdubai.vercel.app/">
+<link rel="icon" href="/wave.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heroes Maker Swimming Academy">
+<meta property="og:title" content="Kids’ Swimming Lessons in Al Warqa, Dubai | Heroes Maker">
+<meta property="og:description" content="Book a free trial at Heroes Maker Swimming Academy, Newlands School, Al Warqa 1, Dubai. See the pool, read Google reviews and ask about small group lessons.">
+<meta property="og:locale" content="en_AE">
+<meta property="og:url" content="https://heroesmakerdubai.vercel.app/">
+<meta property="og:image" content="https://heroesmakerdubai.vercel.app/images/WhatsApp%20Image%202025-07-22%20at%203.02.01%20AM.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "@id": "https://heroesmakerdubai.vercel.app/#academy",
+  "name": "Heroes Maker Swimming Academy",
+  "alternateName": [
+    "Heroes Maker Dubai",
+    "أكاديمية هيروز ميكر للسباحة"
+  ],
+  "url": "https://heroesmakerdubai.vercel.app/",
+  "sport": "Swimming",
+  "telephone": "+971544355480",
+  "sameAs": [
+    "https://www.instagram.com/heroes.maker/",
+    "https://maps.app.goo.gl/4tHFgzhV43f9MR2z6?g_st=ic"
+  ],
+  "image": "https://heroesmakerdubai.vercel.app/assets/class.webp",
+  "location": {
+    "@type": "Place",
+    "name": "Newlands School",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Al Warqa 1",
+      "addressLocality": "Dubai",
+      "addressRegion": "Dubai",
+      "addressCountry": "AE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.1858729,
+      "longitude": 55.4018037
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Newlands+School+Dubai&query_place_id=ChIJNSgYLCthXz4R-1iy8Tk4r1M"
+  }
+}</script>
+<script src="/site.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar"><a href="#top" class="brand" dir="ltr"><span><img src="/assets/badge.webp" alt="" width="220" height="330"></span><b>Heroes Maker<small>Swimming Academy</small></b></a>
+<button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg aria-hidden="true" class="i nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg aria-hidden="true" class="i close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+<nav id="menu"><a href="#gallery">Lessons</a><a href="#reviews">Reviews</a><a href="#location">Pool & location</a><a href="#faq">FAQ</a></nav>
+<a class="lang" href="/ar/" lang="ar">العربية</a>
+<a class="btn toptrial" href="#contact">Book a free trial<svg aria-hidden="true" class="i arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</div></header>
+<main>
+<section class="intro"><div class="wrap hero">
+<div>
+<a class="venue" href="#location"><svg aria-hidden="true" class="i pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Newlands School · Al Warqa 1, Dubai</a>
+<h1>Swimming lessons <em>for kids in Dubai</em></h1>
+<p>From the first kick to swimming a full length, our coaches help children build confidence in small groups at Heroes Maker Swimming Academy.</p>
+<div class="actions"><a class="btn" href="#contact">Book a free trial<svg aria-hidden="true" class="i arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="btn secondary" href="tel:+971544355480"><svg aria-hidden="true" class="i phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4Q2 3 3 8c2 7 6 11 13 13q5 1 5-1v-4l-5-2-2 2q-4-2-6-6l2-2Z"/></svg>Call us</a></div>
+<a class="score" href="#reviews"><b>5.0</b><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><span>87 Google reviews</span></a>
+</div>
+<div class="heroimg"><img src="/assets/class.webp" width="1140" height="855" fetchpriority="high" alt="A Heroes Maker swimming coach with four young swimmers"></div>
+</div></section>
+<section id="reviews" class="wrap section">
+<div class="split"><div><div class="tag"><svg aria-hidden="true" class="i wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8q2.5-3 5 0t5 0t5 0t5 0M2 14q2.5-3 5 0t5 0t5 0t5 0"/></svg>Google reviews</div>
+<h2>What parents say</h2></div>
+<a class="link" href="https://maps.app.goo.gl/4tHFgzhV43f9MR2z6?g_st=ic" target="_blank" rel="noopener noreferrer">See all reviews<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+<div class="cards"><article>
+ <div class="author"><bdi>Relhuss</bdi><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></div>
+ <blockquote>“Now they swim without help and feel confident.”</blockquote><details><summary>Original in Arabic</summary><p lang="ar" dir="rtl">دلوقتي بقوا يسبحوا من غير مساعدة وواثقين من نفسهم</p></details>
+ <a class="link" href="https://maps.app.goo.gl/t39JTzZeS2MCjAb48" target="_blank" rel="noopener noreferrer">View on Google<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </article><article>
+ <div class="author"><bdi>Mohammad El Khatib</bdi><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></div>
+ <blockquote>“Coach Mostafa is excellent with the kids and in training. I noticed a difference in my children quickly.”</blockquote><details><summary>Original in Arabic</summary><p lang="ar" dir="rtl">كوتش مصطفى متميز بالتعامل والتدريب ولاحظت فرق سريع مع اولادي</p></details>
+ <a class="link" href="https://maps.app.goo.gl/fVkqpYQXuyH8iXyP8" target="_blank" rel="noopener noreferrer">View on Google<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </article><article>
+ <div class="author"><bdi>reem abbas</bdi><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></div>
+ <blockquote>“Coach Yousra is the kindest, most talented and most wonderful coach.”</blockquote><details><summary>Original in Arabic</summary><p lang="ar" dir="rtl">كوتش يسرى احن واشطر واروع كوتش</p></details>
+ <a class="link" href="https://maps.app.goo.gl/oqnSHqTjQVuDCNQ79" target="_blank" rel="noopener noreferrer">View on Google<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+ </article></div>
+<p class="note">Selected excerpts translated from Arabic. Google Maps rating on 17 December 2026: 5.0 from 87 reviews.</p>
 </section>
-
-      <section id="features" class="features">
-        <h2 class="section-title">Why Choose Heroes Maker Swimming Academy</h2>
-        <div class="feature-grid">
-          <article class="feature-item">
-            <h3>Certified Coaches</h3>
-            <p>
-              Our experienced instructors specialize in teaching children with
-              proven methods.
-            </p>
-          </article>
-          <article class="feature-item">
-            <h3>Small Class Sizes</h3>
-            <p>
-              Personalized attention for each child ensures faster learning
-              progress.
-            </p>
-          </article>
-          <article class="feature-item">
-            <h3>Indoor Heated Pool</h3>
-            <p>
-              Comfortable, temperature-controlled environment for year-round
-              training.
-            </p>
-          </article>
-          <article class="feature-item">
-            <h3>Flexible Scheduling</h3>
-            <p>Convenient timings to fit your family's busy routine.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
-        <h2 id="gallery-heading" class="section-title">Our Swimming Academy</h2>
-        <div class="gallery-grid" data-lightbox-group="swim">
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.02.01 AM.jpeg"
-            alt="Children learning swimming techniques with instructor"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.02.01 AM.jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.02.02 AM.jpeg"
-            alt="Happy kids enjoying swimming lesson"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.02.02 AM.jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.04.29 AM (1).jpeg"
-            alt="Swimming instructor helping child in pool"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.04.29 AM (1).jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.04.30 AM.jpeg"
-            alt="Children practicing swimming strokes"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.04.30 AM.jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.04.30 AM (2).jpeg"
-            alt="Group swimming lesson in progress"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.04.30 AM (2).jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-          <img
-            src="images/WhatsApp Image 2025-07-22 at 3.04.29 AM.jpeg"
-            alt="Special Offer for Swimming Lessons"
-            data-full="images/WhatsApp Image 2025-07-22 at 3.04.29 AM.jpeg"
-            width="300"
-            height="225"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
-      <div
-        class="lightbox"
-        id="lightbox"
-        role="dialog"
-        aria-modal="true"
-        aria-label="Image viewer"
-      >
-        <button type="button" aria-label="Close lightbox">&times;</button>
-        <img src="" alt="" id="lightbox-img" />
-      </div>
-
-      <section
-        id="location"
-        class="location"
-        aria-labelledby="location-heading"
-      >
-        <h2 id="location-heading" class="section-title">
-          Our Location in Al Warqa, Dubai
-        </h2>
-        <div class="map-embed">
-          <iframe
-            title="Heroes Maker Swimming Academy Location"
-            loading="lazy"
-            allowfullscreen
-            referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28863.501155108417!2d55.3776751!3d25.2096742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5b17cde0a501%3A0x4f4a9c74e04a17c3!2sHeroes%20Maker%20Swimming%20Academy!5e0!3m2!1sen!2sae!4v1691682611267!5m2!1sen!2sae"
-          >
-          </iframe>
-        </div>
-        
-‏        <div class="rating" aria-label="Rated 5 stars on Google">
-‏          ⭐⭐⭐⭐⭐
-  (Rated 5.0 on Google Reviews)
-           
-‏        </div>
-
-        
-        <div class="map-cta">
-          <a
-            href="https://maps.app.goo.gl/4tHFgzhV43f9MR2z6?g_st=ic"
-            target="_blank"
-            rel="noopener noreferrer"
-            >View Reviews on Google</a
-          >
-        </div>
-      </section>
-
-      
-      <section id="contact" class="contact" aria-labelledby="contact-heading">
-        <h2 id="contact-heading" class="section-title">
-          Book Your Free Trial Lesson
-        </h2>
-        <p>
-          Ready to start your child's swimming journey? Contact us today to
-          reserve your spot with our limited-time 10% discount.
-        </p>
-        <div class="contact-actions">
-          <a class="btn-call" href="tel:+971544355480">Call +971 54 435 5480</a>
-          <a
-            class="btn-whatsapp"
-            href="https://wa.me/971544355480?text=Hi%20I'm%20interested%20in%20swimming%20lessons%20for%20my%20child"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Message on WhatsApp</a
-          >
-        </div>
-      </section>
-    </main>
-
-    <div class="mobile-action-bar">
-      <a class="call" href="tel:+971544355480">Call Us</a>
-      <a
-        class="wa"
-        href="https://wa.me/971544355480?text=Hi%20I'm%20interested%20in%20swimming%20lessons%20for%20my%20child"
-        target="_blank"
-        rel="noopener noreferrer"
-        >WhatsApp</a
-      >
-    </div>
-
-    <footer class="site-footer">
-      <p>Heroes Maker Swimming Academy – Al Warqa, Dubai.</p>
-      <small
-        >&copy; <span id="year">2025</span> Heroes Maker Swimming Academy. All
-        rights reserved.</small
-      >
-    </footer>
-
-    <script>
-      (function () {
-        // Mobile navigation toggle
-        const toggleBtn = document.querySelector(".site-nav-toggle");
-        const nav = document.querySelector(".site-nav");
-
-        toggleBtn.addEventListener("click", function () {
-          const isExpanded = this.getAttribute("aria-expanded") === "true";
-          this.setAttribute("aria-expanded", !isExpanded);
-          nav.classList.toggle("is-open");
-        });
-
-        // Lightbox functionality
-        const lightbox = document.getElementById("lightbox");
-        const lightboxImg = document.getElementById("lightbox-img");
-        const closeBtn = lightbox.querySelector("button");
-
-        document
-          .querySelectorAll('[data-lightbox-group="swim"] img')
-          .forEach((img) => {
-            img.addEventListener("click", function () {
-              const fullSizeSrc = this.getAttribute("data-full") || this.src;
-              lightboxImg.src = fullSizeSrc;
-              lightboxImg.alt = this.alt || "Enlarged view";
-              lightbox.classList.add("is-open");
-              document.body.style.overflow = "hidden"; // Prevent scrolling when lightbox is open
-            });
-          });
-
-        function closeLightbox() {
-          lightbox.classList.remove("is-open");
-          document.body.style.overflow = "";
-        }
-
-        closeBtn.addEventListener("click", closeLightbox);
-        lightbox.addEventListener("click", function (e) {
-          if (e.target === lightbox) closeLightbox();
-        });
-
-        // Close lightbox with Escape key
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
-            closeLightbox();
-          }
-        });
-
-        // Update copyright year
-        document.getElementById("year").textContent = new Date().getFullYear();
-
-        // Lazy loading for images
-        if ("loading" in HTMLImageElement.prototype) {
-          // Native lazy loading is supported
-          const lazyImages = document.querySelectorAll('img[loading="lazy"]');
-          lazyImages.forEach((img) => {
-            img.addEventListener("load", function () {
-              this.classList.add("loaded");
-            });
-          });
-        } else {
-          // Fallback for browsers without native lazy loading
-          const lazyImages = document.querySelectorAll('img[loading="lazy"]');
-
-          const lazyLoad = function () {
-            lazyImages.forEach((img) => {
-              if (
-                img.getBoundingClientRect().top <= window.innerHeight + 100 &&
-                img.getBoundingClientRect().bottom >= 0 &&
-                getComputedStyle(img).display !== "none"
-              ) {
-                img.src = img.dataset.src || img.src;
-                img.classList.add("loaded");
-                img.removeAttribute("loading");
-              }
-            });
-          };
-
-          const lazyLoadThrottle = throttle(lazyLoad, 200);
-          window.addEventListener("scroll", lazyLoadThrottle);
-          window.addEventListener("resize", lazyLoadThrottle);
-          lazyLoad(); // Load initial images
-        }
-
-        // Throttle function for scroll events
-        function throttle(func, limit) {
-          let lastFunc;
-          let lastRan;
-          return function () {
-            const context = this;
-            const args = arguments;
-            if (!lastRan) {
-              func.apply(context, args);
-              lastRan = Date.now();
-            } else {
-              clearTimeout(lastFunc);
-              lastFunc = setTimeout(function () {
-                if (Date.now() - lastRan >= limit) {
-                  func.apply(context, args);
-                  lastRan = Date.now();
-                }
-              }, limit - (Date.now() - lastRan));
-            }
-          };
-        }
-      })();
-    </script>
-  </body>
-</html>
-
-
+<section id="location"><div class="wrap section place">
+<figure><a class="photo" href="https://www.newlandsschool.ae/public/uploads/facilities/gallery/112.jpg"><img referrerpolicy="no-referrer" src="https://www.newlandsschool.ae/public/uploads/facilities/gallery/112.jpg" width="920" height="613" loading="lazy" alt="Shaded swimming pool at Newlands School in Al Warqa, Dubai"><svg aria-hidden="true" class="i zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 16h6v-6M4 4l6 6m4 4 6 6"/></svg></a>
+<figcaption>Pool photo from <a class="link" href="https://www.newlandsschool.ae/facilities" target="_blank" rel="noopener noreferrer">Newlands School</a></figcaption></figure>
+<div><div class="tag"><svg aria-hidden="true" class="i pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Al Warqa 1 · Dubai</div>
+<h2>Newlands School pool</h2>
+<p>Our swimming lessons take place under the shade at Newlands School. For your first visit, get directions to the school and check the entrance with our team.</p>
+<div class="actions"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Newlands+School%2C+Al+Warqa+1%2C+Dubai&amp;destination_place_id=ChIJNSgYLCthXz4R-1iy8Tk4r1M" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Get directions</a>
+<a class="link" href="https://wa.me/971544355480?text=Hi%21%20Which%20entrance%20should%20we%20use%20for%20the%20Newlands%20School%20pool%3F" target="_blank" rel="noopener noreferrer">Ask about the gate<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+</div></div></section>
+<section id="gallery" class="wrap section"><div class="tag"><svg aria-hidden="true" class="i wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8q2.5-3 5 0t5 0t5 0t5 0M2 14q2.5-3 5 0t5 0t5 0t5 0"/></svg>Heroes Maker Academy</div>
+<h2>A look at our lessons</h2>
+<div id="features"><span><svg aria-hidden="true" class="i check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Certified coaches</span><span><svg aria-hidden="true" class="i check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Small groups</span><span><svg aria-hidden="true" class="i check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Flexible schedules</span></div>
+<div class="gallery"><a class="photo" href="/assets/group.webp"><img src="/assets/group.webp" loading="lazy" alt="Young swimmers and their coach at the pool edge"><svg aria-hidden="true" class="i zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 16h6v-6M4 4l6 6m4 4 6 6"/></svg></a><a class="photo" href="/assets/coaching.webp"><img src="/assets/coaching.webp" loading="lazy" alt="Learning to kick with a float and a coach"><svg aria-hidden="true" class="i zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 16h6v-6M4 4l6 6m4 4 6 6"/></svg></a><a class="photo" href="/assets/team.webp"><img src="/assets/team.webp" loading="lazy" alt="The Heroes Maker group lined up for practice"><svg aria-hidden="true" class="i zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 16h6v-6M4 4l6 6m4 4 6 6"/></svg></a></div>
+</section>
+<section id="contact" class="wrap"><div id="offer">
+<div><div class="tag"><svg aria-hidden="true" class="i wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8q2.5-3 5 0t5 0t5 0t5 0M2 14q2.5-3 5 0t5 0t5 0t5 0"/></svg>Free trial</div>
+<h2>Ready for a first swim?</h2>
+<p>Ask for available times and check if your package qualifies for 10% off.</p></div>
+<div class="book"><label for="level">Swimming level (optional)</label>
+<select id="level" data-label="Swimming level"><option value="">Not sure yet</option><option value="New to swimming">New to swimming</option><option value="Swims with help">Swims with help</option><option value="Swims independently">Swims independently</option></select>
+<a class="btn whatsapp" href="https://wa.me/971544355480?text=Hi%20Heroes%20Maker%21%20Can%20I%20book%20a%20free%20swimming%20trial%20for%20my%20child%20at%20Newlands%20School%2C%20Al%20Warqa%3F%20Please%20send%20the%20available%20times%20and%20fees." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a10 10 0 1 1 4 4l-6 1z"/><path d="M9 7 8 8q0 5 7 8l2-2-3-1-1 1-3-4 1-1-1-2Z" fill="currentColor"/></svg>Request trial on WhatsApp</a>
+<small>Review your message before sending. Our team will confirm the time.</small></div>
+</div></section>
+<section id="faq" class="wrap section faq"><h2>Before your first lesson</h2><div><details><summary>Can my child join as a beginner?</summary><p>Yes. Tell us how comfortable your child is in water when you ask for a trial. We’ll help you choose a suitable group.</p></details>
+<details><summary>How much do lessons cost?</summary><p>The trial is free. Message us for current package prices and to check whether the 10% discount applies to your booking.</p></details>
+<details><summary>Where do we meet for the trial?</summary><p>At the Newlands School pool in Al Warqa 1, Dubai. Use the school directions above and confirm the entrance with the coach before you travel.</p></details>
+<details><summary>How do I confirm a time?</summary><p>Send your preferred days on WhatsApp. Your booking is confirmed once the team replies with an agreed time.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="#top" class="brand" dir="ltr"><span><img src="/assets/badge.webp" alt="" width="220" height="330"></span><b>Heroes Maker<small>Swimming Academy</small></b></a><a dir="ltr" href="tel:+971544355480">+971 54 435 5480</a><a class="link" href="https://www.instagram.com/heroes.maker/" target="_blank" rel="noopener noreferrer">Instagram<svg aria-hidden="true" class="i ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+<div class="dock"><a class="btn secondary" href="tel:+971544355480"><svg aria-hidden="true" class="i phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4Q2 3 3 8c2 7 6 11 13 13q5 1 5-1v-4l-5-2-2 2q-4-2-6-6l2-2Z"/></svg>Call us</a><a class="btn whatsapp" href="https://wa.me/971544355480?text=Hi%20Heroes%20Maker%21%20Can%20I%20book%20a%20free%20swimming%20trial%20for%20my%20child%20at%20Newlands%20School%2C%20Al%20Warqa%3F%20Please%20send%20the%20available%20times%20and%20fees." target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a10 10 0 1 1 4 4l-6 1z"/><path d="M9 7 8 8q0 5 7 8l2-2-3-1-1 1-3-4 1-1-1-2Z" fill="currentColor"/></svg>Free trial</a></div>
+<dialog aria-label="View photo"><button aria-label="Close"><svg aria-hidden="true" class="i close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img alt=""></dialog>
+</body></html>
