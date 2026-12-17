@@ -226,3 +226,18 @@ footer{padding-bottom:24px}
 @media(max-width:940px){.rail article{flex-basis:calc((100% - 18px)/2)}}
 @media(max-width:680px){.rail article{flex-basis:100%}.pager:not([hidden]){gap:8px}.watch{margin-top:9px}.hero .score{margin-top:12px}}
 @media(orientation:landscape) and (max-height:540px){#film{width:88vw}#film video{height:70dvh}}
+.service .watch{width:fit-content}
+.learning{display:grid;grid-template-columns:minmax(280px,365px) 1fr;align-items:center;gap:6%;padding-block:52px}
+.learning .guide{margin:0}
+#lesson{text-align:center;min-width:0}
+#lesson iframe{display:block;width:100%;max-width:365px;height:clamp(490px,54vw,670px);margin:0 auto 12px;border:1px solid var(--edge);border-radius:18px;background:var(--light)}
+.programReviews{max-width:870px;border-top:1px solid var(--edge);padding:40px 0 30px}
+.programReviews h2{font-size:clamp(24px,2.2vw,32px)}
+.stories{display:grid;gap:14px;margin:22px 0 16px}
+.stories article{background:var(--light)}
+.stories .author{flex-flow:row wrap;justify-content:space-between;width:100%}
+.stories blockquote{margin-block:14px}
+@media(max-width:780px){
+ .learning{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:32px}
+ #lesson iframe{height:min(155vw,645px)}
+}
