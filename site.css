@@ -202,3 +202,6 @@ html[dir=rtl] .hero h1{font-size:clamp(38px,5vw,66px)}
  .dock .btn{padding-inline:7px;font-size:.9em}
  .promo a{padding:6px}
 }
+.rights{width:min(1160px,91%);margin:26px auto 0;padding:20px 0 0;border-top:1px solid #c7dfe6;color:#405970;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px}
+.rights bdi{font:750 15px system-ui,sans-serif;color:#062b52}
+footer{padding-bottom:24px}
